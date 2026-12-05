@@ -1,0 +1,10 @@
+[Event "LLM vs LLM Chess Match"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "GPT"]
+[Black "GPT"]
+[Result "0-1"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Nd6 6. Nxe5 Be7 7. Nxc6 dxc6
+8. Bxc6+ bxc6 9. Rxe7+ Qxe7 10. Qe1 Qxe1# 0-1
